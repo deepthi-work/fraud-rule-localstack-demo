@@ -1,0 +1,4 @@
+{
+  "source": ["fraud.demo"],
+  "detail-type": ["transaction"]
+}

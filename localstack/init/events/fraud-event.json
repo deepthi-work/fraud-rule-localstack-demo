@@ -1,0 +1,8 @@
+[
+  {
+    "Source": "fraud.demo",
+    "DetailType": "transaction",
+    "EventBusName": "fraud-event-bus",
+    "Detail": "{\"transactionId\":\"tx-1001\",\"amount\":15000,\"country\":\"XY\"}"
+  }
+]

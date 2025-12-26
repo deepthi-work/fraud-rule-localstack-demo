@@ -1,0 +1,7 @@
+{
+  "source": ["fraud.demo"],
+  "detail-type": ["transaction"],
+  "detail": {
+    "country": ["XY", "ZZ"]
+  }
+}

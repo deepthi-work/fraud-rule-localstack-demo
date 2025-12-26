@@ -1,0 +1,7 @@
+{
+  "source": ["fraud.demo"],
+  "detail-type": ["transaction"],
+  "detail": {
+    "amount": [{ "numeric": [">", 10000] }]
+  }
+}
